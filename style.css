@@ -143,10 +143,13 @@ html[lang="en"] span[lang="tr"], html[lang="tr"] span[lang="en"] { display: none
 .app-copy h3 { margin: 0; font-size: clamp(1.22rem, 2.5vw, 2rem); line-height: 1.1; letter-spacing: -.04em; }
 .app-description { margin: 1rem 0 1.15rem; color: var(--muted); }
 .app-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin-top: auto; }
-.store, .store-status { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .45rem .7rem; border-radius: .52rem; font-weight: 680; font-size: .82rem; }
-.store { gap: .45rem; background: var(--app-accent); color: #121b19; text-decoration: none; }
+.tactica96 .app-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; width: min(100%, 15.5rem); }
+.store, .store-status { display: inline-flex; align-items: center; padding: .45rem .7rem; font-weight: 680; font-size: .82rem; }
+.store { justify-content: center; gap: .45rem; min-inline-size: 7.5rem; min-height: 2.75rem; border-radius: .52rem; background: var(--app-accent); color: #121b19; text-decoration: none; }
+.tactica96 .store { min-inline-size: 0; padding-inline: .55rem; }
 .store:hover { background: var(--ivory); }
-.store-status { display: inline-block; min-height: auto; border: 1px solid #526164; color: var(--muted); }
+.store-status { gap: .4rem; border: 1px solid #526164; border-radius: 999px; color: var(--app-accent); }
+.store-status::before { content: ""; width: .4rem; height: .4rem; border-radius: 50%; background: currentColor; }
 .text-link { font-weight: 650; text-decoration-thickness: 1px; text-underline-offset: .22em; }
 .text-link:hover { color: var(--accent); }
 .policy { display: inline-flex; gap: .45rem; margin-top: .9rem; color: var(--muted); font-size: .84rem; }
